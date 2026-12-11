@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
+<meta name="description" data-i18n="meta.desc" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
 
-<title>Privacy Policy: Browser Extensions</title>
+<title data-i18n="title.page">Privacy Policy: Browser Extensions</title>
 <style>
   :root { color-scheme: light dark; }
   body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -21,23 +21,27 @@
   a { color: #2b6cb0; }
   @media (prefers-color-scheme: dark) { a { color: #7fb3e8; } }
   footer { margin-top: 3rem; color: #8a8a8a; font-size: .9rem; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+  .topbar .home-link { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; font-weight: 600; }
+  .topbar select { font: inherit; font-size: .95rem; padding-block: .35rem; padding-inline-start: 1rem; padding-inline-end: 2.25rem; border-radius: 6px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%238A919E' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 14px; background-position: right 12px center; max-width: 190px; }
+  [dir="rtl"] .topbar select { background-position: left 12px center; }
 </style>
 <link rel="canonical" href="https://alltabteam.github.io/extensions-privacy/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AllTab">
-<meta property="og:title" content="AllTab extensions">
-<meta property="og:description" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
+<meta property="og:title" data-i18n="meta.title" content="AllTab extensions">
+<meta property="og:description" data-i18n="meta.desc" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
 <meta property="og:url" content="https://alltabteam.github.io/extensions-privacy/">
 <meta property="og:image" content="https://alltabteam.github.io/extensions-privacy/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AllTab extensions: Privacy policy for AllTab Chrome extensions">
+<meta property="og:image:alt" data-i18n="meta.alt" content="AllTab extensions: Privacy policy for AllTab Chrome extensions">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AllTab extensions">
-<meta name="twitter:description" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
+<meta name="twitter:title" data-i18n="meta.title" content="AllTab extensions">
+<meta name="twitter:description" data-i18n="meta.desc" content="Privacy policy for AllTab Chrome extensions: what each extension stores locally on your device, what it never sends, and how to contact us.">
 <meta name="twitter:image" content="https://alltabteam.github.io/extensions-privacy/assets/og-image.png">
-<meta name="twitter:image:alt" content="AllTab extensions: Privacy policy for AllTab Chrome extensions">
+<meta name="twitter:image:alt" data-i18n="meta.alt" content="AllTab extensions: Privacy policy for AllTab Chrome extensions">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,160 +74,180 @@
 </head>
 <body>
 
-<h1>Privacy Policy</h1>
-<p class="sub">Browser extensions published by AllTab · Effective 11 December 2026</p>
+<header class="topbar">
+  <a class="home-link" href="https://alltabteam.github.io/alltab-extensions/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span data-i18n="labs.link">AllTab Labs</span></a>
+  <select id="lang-select" data-i18n-aria="lang.label" aria-label="Language">
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="fr">Français</option>
+    <option value="pt">Português</option>
+    <option value="de">Deutsch</option>
+    <option value="zh">中文</option>
+    <option value="ja">日本語</option>
+    <option value="ru">Русский</option>
+    <option value="hi">हिन्दी</option>
+    <option value="ar">العربية</option>
+    <option value="id">Bahasa Indonesia</option>
+    <option value="bn">বাংলা</option>
+    <option value="ur">اردو</option>
+  </select>
+</header>
 
-<p>This policy covers the Chrome extensions listed below. They share the same design principle:
+<h1 data-i18n="h1">Privacy Policy</h1>
+<p class="sub" data-i18n="sub">Browser extensions published by AllTab · Effective 11 December 2026</p>
+
+<p data-i18n="intro">This policy covers the Chrome extensions listed below. They share the same design principle:
 <strong>everything runs in your browser, nothing is sent to us, and we operate no servers.</strong>
 We have no accounts, no analytics, no tracking and no advertising.</p>
 
 <nav>
   <ul>
-    <li><a href="#cryptotracker">CryptoTracker</a></li>
-    <li><a href="#myfavmanager">MyFavManager</a></li>
-    <li><a href="#mymultimediaarchive">MyMultimediaArchive</a></li>
-    <li><a href="#myorganizer">MyOrganizer</a></li>
-    <li><a href="#webcolorchanger">WebColorChanger</a></li>
-    <li><a href="#pix2char">Pix2Char</a></li>
+    <li><a href="#cryptotracker" data-i18n="nav.cryptotracker">CryptoTracker</a></li>
+    <li><a href="#myfavmanager" data-i18n="nav.myfavmanager">MyFavManager</a></li>
+    <li><a href="#mymultimediaarchive" data-i18n="nav.mymultimediaarchive">MyMultimediaArchive</a></li>
+    <li><a href="#myorganizer" data-i18n="nav.myorganizer">MyOrganizer</a></li>
+    <li><a href="#webcolorchanger" data-i18n="nav.webcolorchanger">WebColorChanger</a></li>
+    <li><a href="#pix2char" data-i18n="nav.pix2char">Pix2Char</a></li>
   </ul>
 </nav>
 
-<h2>What we collect</h2>
-<p><strong>Nothing.</strong> We do not collect, transmit, sell or share personal data. There is no
+<h2 data-i18n="whatcollect.h">What we collect</h2>
+<p data-i18n="whatcollect.p"><strong>Nothing.</strong> We do not collect, transmit, sell or share personal data. There is no
 backend: the extensions have no server of ours to send anything to. We cannot see your data even if
 we wanted to.</p>
 
-<h2>What is stored on your device</h2>
-<p>Settings and content you create are saved locally with <code>chrome.storage</code> (and, where the
+<h2 data-i18n="storeddevice.h">What is stored on your device</h2>
+<p data-i18n="storeddevice.p">Settings and content you create are saved locally with <code>chrome.storage</code> (and, where the
 extension says so, Chrome's own sync). They stay on your device and are removed when you uninstall
 the extension or clear its data. We never receive a copy.</p>
 
-<h2>Network requests</h2>
-<p>Some extensions show live information, so your browser talks <em>directly</em> to public
+<h2 data-i18n="network.h">Network requests</h2>
+<p data-i18n="network.p">Some extensions show live information, so your browser talks <em>directly</em> to public
 third-party services (price APIs, metadata sites, chart embeds) or to the websites you are already
 visiting. Those requests carry only what the feature needs, for example a token symbol, a movie
 title or the address of a page you asked to scan. They never carry an identifier of you, and they
 never pass through us. Each service has its own privacy policy, linked from its website.</p>
 
-<h2>Permissions</h2>
-<p>Each extension requests only what its features need, and the Chrome Web Store listing explains
+<h2 data-i18n="permissions.h">Permissions</h2>
+<p data-i18n="permissions.p">Each extension requests only what its features need, and the Chrome Web Store listing explains
 every permission. We do not use permissions to build profiles of your browsing, and we never inject
 advertising.</p>
 
-<h2>Children</h2>
-<p>These extensions are general-purpose tools, not directed at children, and they collect no data
+<h2 data-i18n="children.h">Children</h2>
+<p data-i18n="children.p">These extensions are general-purpose tools, not directed at children, and they collect no data
 from anyone.</p>
 
-<h2>Changes</h2>
-<p>If a future version needs to handle data differently, this page will be updated before that
+<h2 data-i18n="changes.h">Changes</h2>
+<p data-i18n="changes.p">If a future version needs to handle data differently, this page will be updated before that
 version is published, and the change will be described in the extension's release notes.</p>
 
-<h2>Contact</h2>
-<p>Questions about this policy or a specific extension: visit the
+<h2 data-i18n="contact.h">Contact</h2>
+<p data-i18n="contact.p">Questions about this policy or a specific extension: visit the
 <a href="https://alltab.pages.dev/">AllTab website</a>.</p>
 
 <hr>
 
-<h2 id="cryptotracker">CryptoTracker : Solana, Robinhood &amp; Stocks</h2>
-<p>Price and portfolio tracker for tokens, Robinhood-listed cryptos and stocks.</p>
-<h3>Stored on your device</h3>
+<h2 id="cryptotracker" data-i18n="ct.h">CryptoTracker : Solana, Robinhood &amp; Stocks</h2>
+<p data-i18n="ct.intro">Price and portfolio tracker for tokens, Robinhood-listed cryptos and stocks.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your watchlist, portfolio positions, price alerts, themes and language setting.</li>
-  <li>Optionally, Solana wallet addresses you choose to watch. They are <strong>read-only</strong>:
+  <li data-i18n="ct.stored1">Your watchlist, portfolio positions, price alerts, themes and language setting.</li>
+  <li data-i18n="ct.stored2">Optionally, Solana wallet addresses you choose to watch. They are <strong>read-only</strong>:
       the extension never asks for, stores or uses a private key or seed phrase, and cannot move funds.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>Public price and market APIs (Jupiter, DexScreener, Binance, Coinbase, Yahoo Finance, Stooq,
+  <li data-i18n="ct.net1">Public price and market APIs (Jupiter, DexScreener, Binance, Coinbase, Yahoo Finance, Stooq,
       Alternative.me, Frankfurter), queried with asset symbols or mints, never with your identity.</li>
-  <li>A public Solana RPC endpoint to read the SOL balance, network fee and recent transactions of a
+  <li data-i18n="ct.net2">A public Solana RPC endpoint to read the SOL balance, network fee and recent transactions of a
       wallet address <em>you</em> entered.</li>
-  <li>DexScreener and TradingView chart embeds, loaded only when you open a chart.</li>
+  <li data-i18n="ct.net3">DexScreener and TradingView chart embeds, loaded only when you open a chart.</li>
 </ul>
-<h3>Not collected</h3>
-<p>No trading history or balances are uploaded anywhere. Nothing is shared with us or with anyone else.</p>
+<h3 data-i18n="ct.not.h">Not collected</h3>
+<p data-i18n="ct.not.p">No trading history or balances are uploaded anywhere. Nothing is shared with us or with anyone else.</p>
 
-<h2 id="myfavmanager">MyFavManager : Bookmark manager</h2>
-<p>Browse, sort, clean and back up your Chrome bookmarks.</p>
-<h3>Stored on your device</h3>
+<h2 id="myfavmanager" data-i18n="mf.h">MyFavManager : Bookmark manager</h2>
+<p data-i18n="mf.intro">Browse, sort, clean and back up your Chrome bookmarks.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your tags, notes, favourites, folders you create, saved sessions and settings.</li>
-  <li>Optionally, settings synced through Chrome's own sync. Bookmarks and notes stay on the device.</li>
+  <li data-i18n="mf.stored1">Your tags, notes, favourites, folders you create, saved sessions and settings.</li>
+  <li data-i18n="mf.stored2">Optionally, settings synced through Chrome's own sync. Bookmarks and notes stay on the device.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>Only when you start a dead-link scan: your browser requests the bookmark URLs you asked to check,
+  <li data-i18n="mf.net1">Only when you start a dead-link scan: your browser requests the bookmark URLs you asked to check,
       so the destination sites see the same request they would see if you opened the link. Results are
       kept locally.</li>
-  <li>Import/export happens entirely on your device; exported files go wherever you save them.</li>
+  <li data-i18n="mf.net2">Import/export happens entirely on your device; exported files go wherever you save them.</li>
 </ul>
-<h3>Bookmarks permission</h3>
-<p>Used to read and organise the bookmarks you already have in Chrome. No bookmark data is sent to us.</p>
+<h3 data-i18n="mf.perm.h">Bookmarks permission</h3>
+<p data-i18n="mf.perm.p">Used to read and organise the bookmarks you already have in Chrome. No bookmark data is sent to us.</p>
 
-<h2 id="mymultimediaarchive">MyMultimediaArchive : Image, GIF &amp; Video Collections</h2>
-<p>Archive images, GIFs and videos from web pages into local collections.</p>
-<h3>Stored on your device</h3>
+<h2 id="mymultimediaarchive" data-i18n="mm.h">MyMultimediaArchive : Image, GIF &amp; Video Collections</h2>
+<p data-i18n="mm.intro">Archive images, GIFs and videos from web pages into local collections.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your collections, the item list (page and media addresses) and settings.</li>
-  <li>Files you choose to download are saved through Chrome's download manager.</li>
+  <li data-i18n="mm.stored1">Your collections, the item list (page and media addresses) and settings.</li>
+  <li data-i18n="mm.stored2">Files you choose to download are saved through Chrome's download manager.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>The extension reads images and media from the page you are on, or that you hover over, only to
+  <li data-i18n="mm.net1">The extension reads images and media from the page you are on, or that you hover over, only to
       show the magnifier or add the item to a collection.</li>
-  <li>Nothing is uploaded: there is no cloud library and no account.</li>
+  <li data-i18n="mm.net2">Nothing is uploaded: there is no cloud library and no account.</li>
 </ul>
 
-<h2 id="myorganizer">MyOrganizer Companion : Games, Movies &amp; Books</h2>
-<p>Save games, films, series and books to a personal collection.</p>
-<h3>Stored on your device</h3>
+<h2 id="myorganizer" data-i18n="mo.h">MyOrganizer Companion : Games, Movies &amp; Books</h2>
+<p data-i18n="mo.intro">Save games, films, series and books to a personal collection.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your collection entries, status, ratings, notes and settings.</li>
+  <li data-i18n="mo.stored1">Your collection entries, status, ratings, notes and settings.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>Public metadata services (TMDB, RAWG, Open Library, Google Books) and the pages of TMDB, IMDb,
+  <li data-i18n="mo.net1">Public metadata services (TMDB, RAWG, Open Library, Google Books) and the pages of TMDB, IMDb,
       Letterboxd, Steam and Google Books, queried with titles or the page you are viewing, to fetch
       covers and details.</li>
-  <li>JSON export happens locally.</li>
+  <li data-i18n="mo.net2">JSON export happens locally.</li>
 </ul>
 
-<h2 id="webcolorchanger">WebColorChanger : Per-Site Colors &amp; Night Mode</h2>
-<p>Change colours, apply night mode and adjust font size per website.</p>
-<h3>Stored on your device</h3>
+<h2 id="webcolorchanger" data-i18n="wc.h">WebColorChanger : Per-Site Colors &amp; Night Mode</h2>
+<p data-i18n="wc.intro">Change colours, apply night mode and adjust font size per website.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your colour rules, night-mode settings, font sizes, profiles and themes, per site.</li>
+  <li data-i18n="wc.stored1">Your colour rules, night-mode settings, font sizes, profiles and themes, per site.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>None of ours. The extension only modifies the page you are viewing; the page itself may still load
+  <li data-i18n="wc.net1">None of ours. The extension only modifies the page you are viewing; the page itself may still load
       its own resources as usual.</li>
 </ul>
-<h3>Site access</h3>
-<p>A small script runs on the pages you visit to apply the rules you saved for that site. It reads no
+<h3 data-i18n="wc.site.h">Site access</h3>
+<p data-i18n="wc.site.p">A small script runs on the pages you visit to apply the rules you saved for that site. It reads no
 page content, stores nothing about the page and sends nothing anywhere; if you have no rules for a
 site, the page is left untouched.</p>
 
-<h2 id="pix2char">Pix2Char : Image to ASCII Art</h2>
-<p>Turns images, webcam frames or video into ASCII art.</p>
-<h3>Stored on your device</h3>
+<h2 id="pix2char" data-i18n="px.h">Pix2Char : Image to ASCII Art</h2>
+<p data-i18n="px.intro">Turns images, webcam frames or video into ASCII art.</p>
+<h3 data-i18n="stored.h">Stored on your device</h3>
 <ul>
-  <li>Your settings, theme and language.</li>
+  <li data-i18n="px.stored1">Your settings, theme and language.</li>
 </ul>
-<h3>Network requests</h3>
+<h3 data-i18n="network.h">Network requests</h3>
 <ul>
-  <li>None. Images, webcam frames and video are processed entirely in your browser. Nothing is uploaded,
+  <li data-i18n="px.net1">None. Images, webcam frames and video are processed entirely in your browser. Nothing is uploaded,
       and we never see your images.</li>
 </ul>
-<h3>Clipboard permission</h3>
-<p>Used only when you press paste, to read an image you copied. The clipboard is never read in the
+<h3 data-i18n="px.clip.h">Clipboard permission</h3>
+<p data-i18n="px.clip.p">Used only when you press paste, to read an image you copied. The clipboard is never read in the
 background and its contents are never stored or sent anywhere.</p>
 
 <footer>
-  <p>This page is the privacy policy for the extensions listed above. It contains no trackers and loads
+  <p data-i18n="footer.note">This page is the privacy policy for the extensions listed above. It contains no trackers and loads
   no resources from third parties.</p>
-<p>See also all our extensions at <a href="https://alltabteam.github.io/alltab-extensions/">AllTab Labs extensions</a>.</p>
+<p data-i18n="footer.seealso">See also all our extensions at <a href="https://alltabteam.github.io/alltab-extensions/">AllTab Labs extensions</a>.</p>
   </footer>
 
+<script src="i18n.js"></script>
 </body>
 </html>
