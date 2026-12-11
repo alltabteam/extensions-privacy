@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Browser Extensions</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.25rem; border-bottom: 1px solid #8884; padding-bottom: .3rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  .sub { color: #8a8a8a; margin-top: 0; }
+  code { font-size: .92em; background: #8881; padding: .1em .35em; border-radius: 4px; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .3rem 0; }
+  nav ul { columns: 2; }
+  a { color: #2b6cb0; }
+  @media (prefers-color-scheme: dark) { a { color: #7fb3e8; } }
+  footer { margin-top: 3rem; color: #8a8a8a; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="sub">Browser extensions published by AllTab · Effective 11 December 2026</p>
+
+<p>This policy covers the Chrome extensions listed below. They share the same design principle:
+<strong>everything runs in your browser, nothing is sent to us, and we operate no servers.</strong>
+We have no accounts, no analytics, no tracking and no advertising.</p>
+
+<nav>
+  <ul>
+    <li><a href="#cryptotracker">CryptoTracker</a></li>
+    <li><a href="#myfavmanager">MyFavManager</a></li>
+    <li><a href="#mymultimediaarchive">MyMultimediaArchive</a></li>
+    <li><a href="#myorganizer">MyOrganizer</a></li>
+    <li><a href="#webcolorchanger">WebColorChanger</a></li>
+    <li><a href="#pix2char">Pix2Char</a></li>
+  </ul>
+</nav>
+
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> We do not collect, transmit, sell or share personal data. There is no
+backend: the extensions have no server of ours to send anything to. We cannot see your data even if
+we wanted to.</p>
+
+<h2>What is stored on your device</h2>
+<p>Settings and content you create are saved locally with <code>chrome.storage</code> (and, where the
+extension says so, Chrome's own sync). They stay on your device and are removed when you uninstall
+the extension or clear its data. We never receive a copy.</p>
+
+<h2>Network requests</h2>
+<p>Some extensions show live information, so your browser talks <em>directly</em> to public
+third-party services (price APIs, metadata sites, chart embeds) or to the websites you are already
+visiting. Those requests carry only what the feature needs — for example a token symbol, a movie
+title or the address of a page you asked to scan. They never carry an identifier of you, and they
+never pass through us. Each service has its own privacy policy, linked from its website.</p>
+
+<h2>Permissions</h2>
+<p>Each extension requests only what its features need, and the Chrome Web Store listing explains
+every permission. We do not use permissions to build profiles of your browsing, and we never inject
+advertising.</p>
+
+<h2>Children</h2>
+<p>These extensions are general-purpose tools, not directed at children, and they collect no data
+from anyone.</p>
+
+<h2>Changes</h2>
+<p>If a future version needs to handle data differently, this page will be updated before that
+version is published, and the change will be described in the extension's release notes.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or a specific extension: open an issue at
+<a href="https://github.com/alltabteam/extensions-privacy/issues">github.com/alltabteam/extensions-privacy/issues</a>.</p>
+
+<hr>
+
+<h2 id="cryptotracker">CryptoTracker — Solana, Robinhood &amp; Stocks</h2>
+<p>Price and portfolio tracker for tokens, Robinhood-listed cryptos and stocks.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your watchlist, portfolio positions, price alerts, themes and language setting.</li>
+  <li>Optionally, Solana wallet addresses you choose to watch. They are <strong>read-only</strong>:
+      the extension never asks for, stores or uses a private key or seed phrase, and cannot move funds.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>Public price and market APIs (Jupiter, DexScreener, Binance, Coinbase, Yahoo Finance, Stooq,
+      Alternative.me, Frankfurter, Polymarket) — queried with asset symbols or mints, never with your identity.</li>
+  <li>A public Solana RPC endpoint to read the SOL balance, network fee and recent transactions of a
+      wallet address <em>you</em> entered.</li>
+  <li>DexScreener and TradingView chart embeds, loaded only when you open a chart.</li>
+</ul>
+<h3>Not collected</h3>
+<p>No trading history or balances are uploaded anywhere. Nothing is shared with us or with anyone else.</p>
+
+<h2 id="myfavmanager">MyFavManager — Bookmark manager</h2>
+<p>Browse, sort, clean and back up your Chrome bookmarks.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your tags, notes, favourites, folders you create, saved sessions and settings.</li>
+  <li>Optionally, settings synced through Chrome's own sync. Bookmarks and notes stay on the device.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>Only when you start a dead-link scan: your browser requests the bookmark URLs you asked to check,
+      so the destination sites see the same request they would see if you opened the link. Results are
+      kept locally.</li>
+  <li>Import/export happens entirely on your device; exported files go wherever you save them.</li>
+</ul>
+<h3>Bookmarks permission</h3>
+<p>Used to read and organise the bookmarks you already have in Chrome. No bookmark data is sent to us.</p>
+
+<h2 id="mymultimediaarchive">MyMultimediaArchive — Image, GIF &amp; Video Collections</h2>
+<p>Archive images, GIFs and videos from web pages into local collections.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your collections, the item list (page and media addresses) and settings.</li>
+  <li>Files you choose to download are saved through Chrome's download manager.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>The extension reads images and media from the page you are on, or that you hover over, only to
+      show the magnifier or add the item to a collection.</li>
+  <li>Nothing is uploaded: there is no cloud library and no account.</li>
+</ul>
+
+<h2 id="myorganizer">MyOrganizer Companion — Games, Movies &amp; Books</h2>
+<p>Save games, films, series and books to a personal collection.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your collection entries, status, ratings, notes and settings.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>Public metadata services (TMDB, RAWG, Open Library, Google Books) and the pages of TMDB, IMDb,
+      Letterboxd, Steam and Google Books, queried with titles or the page you are viewing, to fetch
+      covers and details.</li>
+  <li>JSON export happens locally.</li>
+</ul>
+
+<h2 id="webcolorchanger">WebColorChanger — Per-Site Colors &amp; Night Mode</h2>
+<p>Change colours, apply night mode and adjust font size per website.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your colour rules, night-mode settings, font sizes, profiles and themes, per site.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>None of ours. The extension only modifies the page you are viewing; the page itself may still load
+      its own resources as usual.</li>
+</ul>
+<h3>Site access</h3>
+<p>A small script runs on the pages you visit to apply the rules you saved for that site. It reads no
+page content, stores nothing about the page and sends nothing anywhere; if you have no rules for a
+site, the page is left untouched.</p>
+
+<h2 id="pix2char">Pix2Char — Image to ASCII Art</h2>
+<p>Turns images, webcam frames or video into ASCII art.</p>
+<h3>Stored on your device</h3>
+<ul>
+  <li>Your settings, theme and language.</li>
+</ul>
+<h3>Network requests</h3>
+<ul>
+  <li>None. Images, webcam frames and video are processed entirely in your browser. Nothing is uploaded,
+      and we never see your images.</li>
+</ul>
+<h3>Clipboard permission</h3>
+<p>Used only when you press paste, to read an image you copied. The clipboard is never read in the
+background and its contents are never stored or sent anywhere.</p>
+
+<footer>
+  <p>This page is the privacy policy for the extensions listed above. It contains no trackers and loads
+  no resources from third parties.</p>
+</footer>
+
+</body>
+</html>
